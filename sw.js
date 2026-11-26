@@ -1,4 +1,4 @@
-const CACHE_NAME = "lectrack-v21";
+const CACHE_NAME = "lectrack-v22";
 const ASSETS = [
   "./",
   "./index.html",

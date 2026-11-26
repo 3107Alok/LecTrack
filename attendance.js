@@ -31,7 +31,7 @@ function setPhase(phaseKey) {
 
 function getPhaseInfo() {
   if (selectedPhase === 'ese') {
-    return { endDate: new Date("2026-12-07"), label: "Target: Till ESE (Last Instruction Day)", type: "ese" };
+    return { endDate: new Date("2026-12-09"), label: "Target: Till ESE (Last Instruction Day)", type: "ese" };
   }
 
   // Default is MSE-2 (Detention cutoff: 16 Nov)
@@ -173,7 +173,7 @@ function renderDashboard() {
       <span style="color: var(--text-dim); font-size: 0.85rem; font-weight: 700;">Target:</span>
       <select id="phaseSelector" onchange="setPhase(this.value)" class="phase-dropdown">
         <option value="mse2" ${selectedPhase === 'mse2' ? 'selected' : ''}>🎯 Till MSE-2 (16 Nov)</option>
-        <option value="ese" ${selectedPhase === 'ese' ? 'selected' : ''}>🎓 Till ESE (7 Dec)</option>
+        <option value="ese" ${selectedPhase === 'ese' ? 'selected' : ''}>🎓 Till ESE (9 Dec)</option>
       </select>
     </div>
   `;

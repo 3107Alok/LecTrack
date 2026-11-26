@@ -198,7 +198,7 @@ function adjustCalci(code, delta, finalTotal, occurred) {
 }
 
 // ==========================================
-// LAST DAY TO ATTEND MODULE (Till ESE - 7 Dec)
+// LAST DAY TO ATTEND MODULE (Till ESE - 9 Dec)
 // ==========================================
 
 const periodTimeSlots = [
@@ -233,14 +233,14 @@ function switchLastDayTarget(target) {
 }
 
 function calculateLastDaySchedule(targetPct) {
-  const eseEndDate = new Date("2026-12-07");
+  const eseEndDate = new Date("2026-12-09");
   const now = new Date();
   const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const currentTime = now.getHours() * 60 + now.getMinutes();
 
   const elapsedClasses = (typeof getElapsedClasses === 'function') ? getElapsedClasses() : {};
 
-  // 1. Calculate remaining scheduled classes till 7 Dec
+  // 1. Calculate remaining scheduled classes till 9 Dec
   let remainEse = {};
   let current = new Date(todayMid);
   while (current <= eseEndDate) {
@@ -378,7 +378,7 @@ function renderLastDayView(targetPct) {
     heroEl.innerHTML = `
       <div class="lastday-hero-card" style="border-color: rgba(16, 185, 129, 0.4); padding: 12px 16px;">
         <div class="lastday-hero-main" style="color: #10b981; font-size: 1.15rem;">🎉 All Targets Met (${targetPct}%)</div>
-        <div class="lastday-hero-sub">You can safely bunk all remaining classes till ESE (7 Dec).</div>
+        <div class="lastday-hero-sub">You can safely bunk all remaining classes till ESE (9 Dec).</div>
       </div>
     `;
   } else if (latestLecture) {

@@ -17,7 +17,7 @@ const GLOBAL_MONTH_NAMES = ["January", "February", "March", "April", "May", "Jun
 
 // Sem Dates
 const startDate = new Date("2026-08-03");
-const endDate = new Date("2026-12-07");
+const endDate = new Date("2026-12-09");
 
 // Baseline date when pastData was recorded (Tuesday, 27 October 2026)
 const pastDataDate = new Date("2026-10-27");
@@ -49,7 +49,7 @@ const calendarEvents = [
   { date: "2026-10-20", type: "holiday", title: "Dussehra" },
   { start: "2026-11-06", end: "2026-11-11", type: "holiday", title: "Diwali Break" },
   { date: "2026-11-24", type: "holiday", title: "Guru Nanak Jayanti" },
-  { start: "2026-12-08", end: "2026-12-11", type: "holiday", title: "ESE Prep Break" },
+  { start: "2026-12-10", end: "2026-12-11", type: "holiday", title: "ESE Prep Break" },
   { date: "2026-12-25", type: "holiday", title: "Christmas" },
 
   // Exams
