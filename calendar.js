@@ -97,7 +97,7 @@ function generateMonthHTML(month, year) {
 
     let isFinished = isPast;
     if (isToday && isExam) {
-      const specificEndTime = getLatestExamEndTime(d, month);
+      const specificEndTime = (typeof getLatestExamEndTime === 'function') ? getLatestExamEndTime(d, month) : null;
       if (specificEndTime) {
         isFinished = now > specificEndTime;
       } else {
