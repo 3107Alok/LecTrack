@@ -5,8 +5,8 @@ const pastData = {
   "CS311L": { present: 28, total: 28 },
   "HS203L": { present: 16, total: 16 },
   "HS204L": { present: 16, total: 16 },
-  "IT401B": { present: 46, total: 47 },
-  "CS312B": { present: 45, total: 45 },
+  "IT401B": { present: 45, total: 46 },
+  "CS312B": { present: 43, total: 43 },
   "PE": { present: 54, total: 56 },
   "CS311P": { present: 18, total: 18 },
   "CS313P": { present: 40, total: 42 }
