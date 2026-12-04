@@ -9,7 +9,7 @@ const pastData = {
   "CS312B": { present: 43, total: 43 },
   "PE": { present: 54, total: 56 },
   "CS311P": { present: 18, total: 18 },
-  "CS313P": { present: 40, total: 42 }
+  "CS313P": { present: 38, total: 40 }
 };
 
 // Target phase calculation
